@@ -22,7 +22,7 @@
 |:-------|:--------------|:---------------|:------|
 | StuffIt | No encryption | Mac OS         | Can unpack all files I've been able to locate. |
 | StuffIt X | Partial       | Mac OS         | Can unpack many files, some more obscure features are still unsupported. JPEG compression is also unsupported. |
-| DiskDoubler | Almost full   | Mac OS         | All compression algorithms are implemented, but a few rare ones are untested. If you have some files that do not work, please post them in [issue 149](http://code.google.com/p/theunarchiver/issues/detail?id=149) on the bug tracker. |
+| DiskDoubler | Almost full   | Mac OS         | All compression algorithms are implemented, but a few rare ones are untested. If you have some files that do not work, please post them in [issue 149](https://bitbucket.org/WAHa_06x36/theunarchiver/issues/149) on the bug tracker. |
 | Compact Pro | No encryption | Mac OS         |       |
 | PackIt | Full          | Mac OS         |       |
 | Cpio   | Full          | Unix           |       |
@@ -56,10 +56,10 @@
 
 | Format | Notes | Issue number |
 |:-------|:------|:-------------|
-| Ace 2.0 | Proprietary, requires reverse engineering. | [58](http://code.google.com/p/theunarchiver/issues/detail?id=58) |
-| StuffIt X JPEG | Propietary, hugely complicated algorithm. Would require lots of reverse engineering. Supposedly patented, but I have been unable to locate the patent (which would contain useful information about the format). | [146](http://code.google.com/p/theunarchiver/issues/detail?id=146) |
+| Ace 2.0 | Proprietary, requires reverse engineering. | [58](https://bitbucket.org/WAHa_06x36/theunarchiver/issues/58) |
+| StuffIt X JPEG | Propietary, hugely complicated algorithm. Would require lots of reverse engineering. Supposedly patented, but I have been unable to locate the patent (which would contain useful information about the format). | [146](https://bitbucket.org/WAHa_06x36/theunarchiver/issues/146) |
 | DMG    | Mac OS X disk images with a HFS+ filesystem. |              |
-| PAR    | Not an archive format, but recovery records for missing archive parts. | [39](http://code.google.com/p/theunarchiver/issues/detail?id=39) |
-| SHK    | Apple II archive format. | [119](http://code.google.com/p/theunarchiver/issues/detail?id=119) |
+| PAR    | Not an archive format, but recovery records for missing archive parts. | [39](https://bitbucket.org/WAHa_06x36/theunarchiver/issues/39) |
+| SHK    | Apple II archive format. | [119](https://bitbucket.org/WAHa_06x36/theunarchiver/issues/119) |
 | Amiga compressors | The Amiga had a lot of different single-file compressors. Support for more of these would be useful. libxfd supports many of them, but is mostly 68k only. |              |
 | Deb    | Linux package format. |              |

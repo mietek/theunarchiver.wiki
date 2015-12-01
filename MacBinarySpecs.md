@@ -7,11 +7,11 @@ The MacBinary specs used to be available at http://www.lazerware.com/formats/mac
 ## Macintosh Binary Transfer Format ("MacBinary") Standard Proposal ##
 ## Dennis F. Brothers - 13 March 1985 ##
 
-_([Revision 1](https://code.google.com/p/theunarchiver/source/detail?r=1) - 10 April 1985 - Miscellaneous clarifications)_
+_(Revision 1 - 10 April 1985 - Miscellaneous clarifications)_
 
-_([Revision 2](https://code.google.com/p/theunarchiver/source/detail?r=2) - 12 April 1985 - Corrected reversal of icon position v,h)_
+_(Revision 2 - 12 April 1985 - Corrected reversal of icon position v,h)_
 
-_([Revision 3](https://code.google.com/p/theunarchiver/source/detail?r=3) - 6 May 1985 - Added processor ID, general cleanup)_
+_(Revision 3 - 6 May 1985 - Added processor ID, general cleanup)_
 
 
 The following notes are a proposal for a standard format for binary transfer of arbitrary Macintosh documents via a telecommunication link. It is intended for use both between Macintoshes running (possibly different) terminal programs which adhere to the standard, and for use in uploading arbitrary Macintosh documents to remote systems (where it is presumed that they will be stored as an exact image of the data transmitted). A proposal is also made for standard processing to be performed on text files transferred via a protocol, to maximize the likelihood that text files transmitted to a remote system will be usable by that system, and that text files received from a remote system will be usable by the Macintosh.

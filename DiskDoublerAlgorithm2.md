@@ -4,7 +4,7 @@ DiskDoubler's algorithms numbers 2 and 5 appears to use an extremely uncommon co
 
 DiskDoubler uses 256 splay trees (or optionally less, for algorithm 5) to encode individual bytes. Which tree to use for each byte is determined by the previous byte (if less than 256 trees are used, the low-order bits are used to select the tree).
 
-See http://code.google.com/p/theunarchiver/source/browse/XADMaster/XADDiskDoublerMethod2Handle.m for the specifics of the algorithm, or see the stand-alone implementation provided below.
+See https://bitbucket.org/WAHa_06x36/theunarchiver/src/default/XADMaster/XADDiskDoublerMethod2Handle.m for the specifics of the algorithm, or see the stand-alone implementation provided below.
 
 # Benchmarks #
 

@@ -4,7 +4,7 @@
   * DiskDoublerArchiveFormat1
   * DiskDoublerArchiveFormat2
 
-(See http://code.google.com/p/theunarchiver/source/browse/trunk/XADMaster/XADDiskDoublerParser.m for now.)
+(See https://bitbucket.org/WAHa_06x36/theunarchiver/src/default/XADMaster/XADDiskDoublerParser.m for now.)
 
 # Algorithms #
 

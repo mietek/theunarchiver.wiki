@@ -6,7 +6,7 @@ If you have any problems with the alpha version, please, file bugs on the issues
 
 Get the latest version from the downloads page:
 
-http://code.google.com/p/theunarchiver/downloads/list
+http://unarchiver.c3.cx/unarchiver
 
 Obviously, this version may not work for you, so be prepared to downgrade to 1.6.1 if it causes issues for you.
 
